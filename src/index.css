@@ -1,0 +1,25 @@
+@import "tailwindcss";
+:root {
+  --color-bordeaux: #6B0F1A;
+  --color-bordeaux-dark: #4A0710;
+  --color-bordeaux-deep: #35050B;
+
+  --color-gold: #D4AF37;
+  --color-gold-light: #E8D28A;
+
+  --color-cream: #F8F5EF;
+  --color-cream-dark: #EFE6D8;
+
+  --color-white: #FFFFFF;
+  --color-text: #2B171A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-text);
+}
